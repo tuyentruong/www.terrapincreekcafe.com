@@ -17,6 +17,7 @@ body {
 }
 
 #openTableReservationRow {
+    position: absolute;
     box-sizing: border-box;
     text-align: center;
 }
