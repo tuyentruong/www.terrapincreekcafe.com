@@ -16,6 +16,20 @@ body {
     height: 100%;
 }
 
+.opentable-wrapper {
+    position: relative;
+    z-index: 50; /* Higher than the photo gallery/banner below it */
+    background-color: #c4cbac;
+    height: 400px;
+    width: 875px;
+    color: #404910;
+    padding: 0;
+    margin-top: 5px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 2px;
+}
+
 .openTableReservationRow {
     position: absolute;
     box-sizing: border-box;
@@ -131,6 +145,8 @@ div.center, table.center {
 }
 
 .main {
+    position: relative;
+    z-index: 40; /* Higher than the photo gallery/banner below it */
     background-color: #c4cbac;
     height: 400px;
     width: 875px;
