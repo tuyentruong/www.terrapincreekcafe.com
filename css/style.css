@@ -16,7 +16,7 @@ body {
     height: 100%;
 }
 
-#openTableReservationRow {
+.openTableReservationRow {
     position: absolute;
     box-sizing: border-box;
     text-align: center;
@@ -131,7 +131,6 @@ div.center, table.center {
 }
 
 .main {
-    position: relative";
     background-color: #c4cbac;
     height: 400px;
     width: 875px;
