@@ -131,7 +131,7 @@ div.center, table.center {
 }
 
 .main {
-    position: absolute";
+    position: relative";
     background-color: #c4cbac;
     height: 400px;
     width: 875px;
